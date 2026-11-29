@@ -86,7 +86,6 @@ class Vegetable(Plant):
 
     def age(self) -> None:
         super().age()
-        self.nutritional_value += 1
 
     def show(self) -> None:
         super().show()
